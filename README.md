@@ -44,13 +44,17 @@
 
 
 
-
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hemnath77&show_icons=true&locale=en&layout=compact" alt="hemnath77" /></p>
 
 <div align="center">
   <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hemnath77&theme=dark" /></p>
 </div>
 
+
 ## Github Stats
+
+
+
 
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hemnath77&theme=github_dark)
