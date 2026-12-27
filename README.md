@@ -25,19 +25,14 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-Hemnath77-orange?style=flat-square&logo=leetcode)](https://leetcode.com/Hemnath77/)
 
 
-
-
 <h2 align="left">Techs</h2>
 
- ![Github](https://img.shields.io/badge/Github-%234285F4.svg?style=for-the-badge&logo=Github&logoColor=white)  ![Windows](https://img.shields.io/badge/Windows-%234285F4.svg?style=for-the-badge&logo=Windows&logoColor=white)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Colab](https://img.shields.io/badge/GoogleColab-%234285F4.svg?style=for-the-badge&logo=google-colab&logoColor=white)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![vscode](https://img.shields.io/badge/vscode-%234285F4.svg?style=for-the-badge&logo=vscode&logoColor=white) 
- ![pycharm](https://img.shields.io/badge/pycharm-%234285F4.svg?style=for-the-badge&logo=pycharm&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 
- ![jupyter](https://img.shields.io/badge/jupyter-%234285F4.svg?style=for-the-badge&logo=jupyter&logoColor=white)  ![pandas](https://img.shields.io/badge/Pandas-%234285F4.svg?style=for-the-badge&logo=Pandas&logoColor=white)  ![numpy](https://img.shields.io/badge/numpy-%234285F4.svg?style=for-the-badge&logo=numpy&logoColor=white)  ![aws](https://img.shields.io/badge/aws-%234285F4.svg?style=for-the-badge&logo=aws&logoColor=white) 
-  ![Matplotlib](https://img.shields.io/badge/Matplotlib-%234285F4.svg?style=for-the-badge&logo=Matplotlib&logoColor=white)  ![Seaborn](https://img.shields.io/badge/Seaborn-%234285F4.svg?style=for-the-badge&logo=Seaborn&logoColor=white)  ![plotly](https://img.shields.io/badge/plotly-%234285F4.svg?style=for-the-badge&logo=plotly&logoColor=white) 
-  ![powerBi](https://img.shields.io/badge/PowerBi-%234285F4.svg?style=for-the-badge&logo=MicrosoftPowerBi&logoColor=white)  ![excel](https://img.shields.io/badge/Excel-%234285F4.svg?style=for-the-badge&logo=excel&logoColor=white)   ![Tableau](https://img.shields.io/badge/Tableau-%234285F4.svg?style=for-the-badge&logo=Tableau&logoColor=white) 
-    ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-%234285F4.svg?style=for-the-badge&logo=BeautifulSoup&logoColor=white) 
- ![Framer](https://img.shields.io/badge/Framer-%234285F4.svg?style=for-the-badge&logo=Framer&logoColor=white) 
-
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 
 ## Leetcode Stats
 [![LeetCode Stats](https://leetcard.jacoblin.cool/Hemnath77?ext=heatmap)](https://leetcode.com/Hemnath77)
